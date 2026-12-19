@@ -34,6 +34,6 @@ Teams where the AI has to be right: regulated industries, live operations, real 
 
 Send me two lines on what you're building and what breaks today. I'll reply with how I'd build it.
 
-[Book a consultation](https://calendar.app.google/CrdUeaVwYvWYuD9z9) | [LinkedIn](https://www.linkedin.com/in/vinay-prasad-devaraja-b243bb42b/) | [Upwork](https://www.upwork.com/freelancers/vinayprasad)
+[Book a consultation](https://calendar.app.google/1YczQ1RHcoN5wEDD8) | [LinkedIn](https://www.linkedin.com/in/vinay-prasad-devaraja-b243bb42b/) | [Upwork](https://www.upwork.com/freelancers/vinayprasad)
 
 *I work freelance through my own company, [Zwift Labs Limited](https://zwiftlabs.com).*
