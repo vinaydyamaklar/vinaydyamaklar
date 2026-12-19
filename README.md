@@ -1,49 +1,33 @@
-# 🤖 Vinay | LLM Engineer | Multi-Agent Systems & RAG Specialist
+# Vinay Prasad | Freelance Senior AI Engineer
 
-I architect production-grade AI systems that solve real business problems. My solutions have:
+I build AI agents and RAG systems that run in production in telecom, fintech and healthcare, where a wrong answer costs money or a licence.
 
-- Vectorized 100,000+ insurance documents for Fortune 30 executives
-- Built multi-agent systems with FCA compliance guardrails for fintech
-- Deployed enterprise RAG pipelines processing millions of queries
+## Results
 
-## 🚀 Recent Impact Projects
+**Telecom operator (current):** root cause analysis that runs itself. When an incident is raised, a multi-agent system checks alarms, KPIs, network topology, planned works and a knowledge base that ingests around 2,500 engineer tickets every day, then reports the likely cause. Nobody has to ask it.
 
-➔ **aiAvenue AI Recruitment** - Prompt optimization and RAG/semantic matching for candidate scoring with angfuse integration for observability
+**Gains App (UK fintech):** an AI financial advice chatbot launched to 15,000 users, grown to 20,000 by the time I finished, with FCA-compliant guardrails on an architecture designed for up to 1 million.
 
-➔ **Gains App AI Backend** - Multi-agent financial assistant system using LangChain & LangGraph with real-time compliance monitoring
+**aiAvenue (AI recruitment):** a rule-based interview bot replaced by an LLM interviewer that runs the whole interview alone and hands over to a human only when needed.
 
-➔ **Enterprise Document Intelligence** - RAG system at Carelon powering executive decision-making across 100K+ insurance documents
+**Carelon (health insurance):** the LLM and RAG side of a system that flags insurance submissions with missing information.
 
-➔ **AwesomeHires** - [AwesomeHires](https://awesomehires.com/) uses AI to instantly screen, interview, and schedule your applicants 24/7 so you only talk to the top 5%.
+## Proof
 
-## 💡 Technical Philosophy
+Top Rated Plus on Upwork with 100% Job Success. Five stars on every Upwork job. 10 years in software. Datalumina Certified: AI Engineer Expert.
 
+## What clients say
 
-You dream it, I engineer it to last. I work with founders who see what's possible and need someone equally committed to making it real, scalable, and bulletproof.
-
-## 🎯 Certifications & Expertise
-
-
-- **Datalumina Certified: AI Engineer Expert** - Advanced certification in production AI systems
-- **8+ Years** in full-stack development and cloud infrastructure
-
-## 🛠 Core Tech Stack
-
-- **LLM Orchestration**: LangChain, LangGraph, OpenAI, Anthropic Claude, Gemini
-- **Vector Databases**: pgvector, Pinecone, Chroma
-- **Infrastructure**: AWS (EC2, ASG, Lambda, S3, RDS), Docker, Kubernetes
-- **Backend**: FastAPI, Python, Node.js
-- **Frontend**: React, Next.js, TypeScript
-- **Monitoring**: Custom observability pipelines, LangSmith
-
-## ⭐ What Clients Say ⭐⭐⭐⭐⭐
 <img src="jamie.png" height="70" /> <img src="aiAvenue.png" height="70"/> <img src="adam.png" height="70" />
 
-## 🤝 Let's Build Something
+## Core tools
 
-Looking for an AI engineer who delivers production-ready systems? I specialise in fintech, enterprise AI, and document intelligence.
+Python, LangGraph, MCP, RAG, graph and vector search, FastAPI, React, AWS, Gemini, OpenAI, Claude.
 
-🗓️[Book a consultation](https://calendar.app.google/CrdUeaVwYvWYuD9z9) | 📧 [Connect on LinkedIn](https://www.linkedin.com/in/vinay-devaraja/) | 💼 [View on Upwork](https://www.upwork.com/freelancers/vinaydevaraja)
+## Work with me
 
+Tell me what you need the AI to do and what happens when it gets it wrong. I'll tell you how I'd build it.
 
-*Operating through [Zwift Labs Limited](https://zwiftlabs.com)*
+[Book a consultation](https://calendar.app.google/CrdUeaVwYvWYuD9z9) | [LinkedIn](https://www.linkedin.com/in/vinay-prasad-devaraja-b243bb42b/) | [Upwork](https://www.upwork.com/freelancers/vinayprasad)
+
+*I work freelance through my own company, [Zwift Labs Limited](https://zwiftlabs.com).*
