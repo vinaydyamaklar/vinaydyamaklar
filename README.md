@@ -28,7 +28,7 @@ Teams where the AI has to be right: regulated industries, live operations, real 
 
 ## Background
 
-10 years in software. MSc in Cloud and Machine Learning. Datalumina Certified: AI Engineer Expert. Python, LangGraph, MCP, FastAPI, React, AWS, Gemini, OpenAI, Claude.
+10 years in software. Postgraduate Diploma in Cloud Technologies. Datalumina Certified: AI Engineer Expert. Python, LangGraph, MCP, FastAPI, React, AWS, Gemini, OpenAI, Claude.
 
 ## Work with me
 
