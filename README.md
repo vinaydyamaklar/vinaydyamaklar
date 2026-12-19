@@ -1,4 +1,4 @@
-# Vinay Prasad | Freelance Senior AI Engineer
+# Freelance Senior AI Engineer
 
 Multi-agent and RAG systems for regulated, high-stakes work: telecom network operations, FCA-regulated fintech, health insurance. Top Rated Plus on Upwork with 100% Job Success. Based in Ireland (EU).
 
